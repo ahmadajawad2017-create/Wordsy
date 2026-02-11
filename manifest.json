@@ -1,0 +1,22 @@
+
+{
+  "name": "WORDSY English Assistant",
+  "short_name": "WORDSY",
+  "description": "Academic English Vocabulary Assistant by Dr. Ahmed Abdeljawad",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e8eff7",
+  "theme_color": "#1e3a5f",
+  "icons": [
+    {
+      "src": "https://picsum.photos/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
